@@ -6,7 +6,14 @@
     <atom:link href="https://ducostudios.github.io/husvagn-quest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Notiser när husvagnar blir lediga eller uthyrda på Bödagårdens Camping, Öland.</description>
     <language>sv</language>
-    <lastBuildDate>Mon, 07 Dec 2026 03:57:30 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:46:11 GMT</lastBuildDate>
+    <item>
+      <title>Husvagn ej längre tillgänglig: Stor husvagn närmast strandängarna plats 343 (plats 343)</title>
+      <link>https://www.bodagarden.nu/advert/stor-husvagn-narmast-strandangarna-plats-343/</link>
+      <guid isPermaLink="false">10774-gone-2026-12-07T14:46:11.981Z</guid>
+      <pubDate>Mon, 07 Dec 2026 14:46:11 GMT</pubDate>
+      <description>Husvagnen &quot;Stor husvagn närmast strandängarna plats 343&quot; (plats 343) är inte längre listad - troligen uthyrd av någon annan.</description>
+    </item>
     <item>
       <title>Ny husvagn tillgänglig: Stor husvagn närmast strandängarna plats 343 (plats 343)</title>
       <link>https://www.bodagarden.nu/advert/stor-husvagn-narmast-strandangarna-plats-343/</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="false">10364-new-2026-08-04T13:44:14.188Z</guid>
       <pubDate>Tue, 04 Aug 2026 13:44:14 GMT</pubDate>
       <description>En ny husvagn dök upp på Bödagårdens Camping: &quot;Husvagn Hobby 540. Ledig v.32-36&quot;, plats 307. https://www.bodagarden.nu/advert/en-husvagn-hobby-540-ul-de-luxe/</description>
-    </item>
-    <item>
-      <title>Ny husvagn tillgänglig: Stor barnkammarvagn uthyres (plats 606)</title>
-      <link>https://www.bodagarden.nu/advert/stor-barnkammarvagn-uthyres/</link>
-      <guid isPermaLink="false">10334-new-2026-08-04T13:44:14.188Z</guid>
-      <pubDate>Tue, 04 Aug 2026 13:44:14 GMT</pubDate>
-      <description>En ny husvagn dök upp på Bödagårdens Camping: &quot;Stor barnkammarvagn uthyres&quot;, plats 606. https://www.bodagarden.nu/advert/stor-barnkammarvagn-uthyres/</description>
     </item>
   </channel>
 </rss>

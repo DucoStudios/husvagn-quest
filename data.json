@@ -1,18 +1,15 @@
 {
-  "lastUpdated": "2026-12-07T03:57:30.664Z",
-  "adverts": [
+  "lastUpdated": "2026-12-07T14:46:11.981Z",
+  "adverts": [],
+  "feedItems": [
     {
+      "type": "gone",
       "id": "10774",
       "title": "Stor husvagn närmast strandängarna plats 343",
       "url": "https://www.bodagarden.nu/advert/stor-husvagn-narmast-strandangarna-plats-343/",
       "plats": "343",
-      "postedISO": "2026-11-13",
-      "postedRaw": "13 november, 2026",
-      "image": "https://www.bodagarden.nu/wp-content/uploads/2026/11/IMG_1923-2-310x190.jpg",
-      "firstSeenByScraper": "2026-11-14T01:11:21.194Z"
-    }
-  ],
-  "feedItems": [
+      "eventDate": "2026-12-07T14:46:11.981Z"
+    },
     {
       "type": "new",
       "id": "10774",
@@ -483,14 +480,6 @@
       "title": "Husvagn Hobby 540. Ledig v.32-36",
       "url": "https://www.bodagarden.nu/advert/en-husvagn-hobby-540-ul-de-luxe/",
       "plats": "307",
-      "eventDate": "2026-08-04T13:44:14.188Z"
-    },
-    {
-      "type": "new",
-      "id": "10334",
-      "title": "Stor barnkammarvagn uthyres",
-      "url": "https://www.bodagarden.nu/advert/stor-barnkammarvagn-uthyres/",
-      "plats": "606",
       "eventDate": "2026-08-04T13:44:14.188Z"
     }
   ]

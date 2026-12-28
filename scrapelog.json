@@ -1,15 +1,5 @@
 [
   {
-    "at": "2026-11-28T05:55:20.905Z",
-    "totalAdverts": 1,
-    "newCount": 0,
-    "goneCount": 0,
-    "weekMatchNewCount": 0,
-    "weekMatchGoneCount": 0,
-    "notified": false,
-    "bootstrap": false
-  },
-  {
     "at": "2026-11-28T14:56:05.033Z",
     "totalAdverts": 1,
     "newCount": 0,
@@ -861,6 +851,16 @@
   },
   {
     "at": "2026-12-28T01:54:06.902Z",
+    "totalAdverts": 0,
+    "newCount": 0,
+    "goneCount": 0,
+    "weekMatchNewCount": 0,
+    "weekMatchGoneCount": 0,
+    "notified": false,
+    "bootstrap": false
+  },
+  {
+    "at": "2026-12-28T09:12:53.460Z",
     "totalAdverts": 0,
     "newCount": 0,
     "goneCount": 0,
